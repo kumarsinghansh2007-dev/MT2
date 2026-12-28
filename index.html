@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="heading"><h2>Student Registration Form</h2></div>
+    <p>Complete the form below to register for your chosen programme.</p><br>
+       <div class="outer">
+    <div class="box">
+     
+<div class="inner" style="color:navy; font-weight: bold;"><h2>Student Registration</h2><br>
+<div class="name">Student Name &nbsp; &nbsp; <input type="text " placeholder="Enter your full name"></div><br>
+<div class="name">Email Adress &nbsp; &nbsp; <input type="email" placeholder="name@example.com" required></div><br>
+<div class="name">Mobile Number &nbsp; &nbsp; <input type="number" placeholder="Enter mobile number" max="10"></div><br>
+<div class="name">Date Of Birth &nbsp; &nbsp; <input type="date" required></div><br>
+<div class="name">Gender &nbsp; &nbsp; &nbsp; 
+    <input type="radio" name="gender" value="male"><label for="male">Male</label>
+    <input type="radio" name="gender" value="female"><label for="Female">Female</label>
+    <input type="radio" name="gender" value="other"><label for="other">Other</label>
+</div><br>
+<div class="name">Course &nbsp; &nbsp;  <select><br>
+<option value="Select a course">Select a course</option>
+<option value="Btech">Btech</option>
+<option value="BCA">BCA</option>
+</select><br><br>
+<div class="name">Address &nbsp <textarea row="2" cols="20" placeholder="Enter your address"></textarea></div>
+</div><br> 
+<div class="name">Upload Photograph &nbsp; <input type="file" placeholder="Choose file"></div></div><br>
+<center><div id="Submit"><button>Submit</button></div>
+<div id="Reset"><button>Reset</button></div></center>
+   </div></div>
+    
+</body>
+</html>

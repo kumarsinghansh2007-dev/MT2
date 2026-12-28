@@ -1,0 +1,57 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+.heading{
+    background-color: navy;
+    height: 40px;
+    border:2px solid #000080;
+    border-radius: 4px;
+    color: white;
+    margin: 2px;
+    padding-top:3px;
+    padding-left: 5px;
+    padding-bottom: 3px;
+}
+    
+.box{
+    border: 3px solid navy;
+    height: 400px;
+    width: 500px;
+    border-radius:2px;
+}
+
+.name{
+    color: navy;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+.outer{
+margin-left:30px;
+padding-left: 20px;
+}
+.inner{
+    margin-left: 10px;
+    padding-left: 10px;;
+}
+#Reset{
+    display: inline-block;
+    background-color: grey;
+    color: white;
+    height:30px;
+    width: 60px;
+     padding-top: 5px;
+}
+#Submit{
+    display: inline-block;
+    background-color: rgb(8, 102, 191);
+    color: white;
+    height:30px;
+    width: 60px;
+    padding-top: 5px;
+    
+}
+p{
+    margin-left: 5px;
+}
